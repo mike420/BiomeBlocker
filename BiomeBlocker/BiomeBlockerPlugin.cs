@@ -90,7 +90,14 @@ public class BiomeBlockerPlugin : BaseUnityPlugin
 		harmony?.UnpatchSelf();
 	}
 
-	private static void OnSettingChanged(object sender, SettingChangedEventArgs args) => LockRules.Invalidate();
+	private static void OnSettingChanged(object sender, SettingChangedEventArgs args)
+	{
+		// Colors are read as they are drawn, and change every frame while one is dragged in the color picker
+		if (args.ChangedSetting.SettingType != typeof(Color))
+		{
+			LockRules.Invalidate();
+		}
+	}
 
 	private static void OnKeyChanged(string key) => LockRules.Invalidate();
 }
