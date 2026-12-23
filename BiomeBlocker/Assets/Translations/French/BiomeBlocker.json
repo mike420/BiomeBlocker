@@ -30,6 +30,8 @@
   "cfg_biomeblocker_wall_brightness_desc": "Intensité de la lueur du mur. Réglage local.",
   "cfg_biomeblocker_wall_scroll_speed": "Vitesse de défilement",
   "cfg_biomeblocker_wall_scroll_speed_desc": "Vitesse à laquelle les hexagones montent le long du mur (mètres par seconde). 0 les laisse immobiles. Réglage local.",
+  "cfg_biomeblocker_wall_hit_distortion": "Distorsion à l'impact",
+  "cfg_biomeblocker_wall_hit_distortion_desc": "Intensité des ondulations du mur, qui déforment la vue à travers lui, là où un joueur, une créature ou un navire le heurte. 0 la désactive. Réglage local.",
   "cfg_biomeblocker_section_map": "Carte",
   "cfg_biomeblocker_map_show_on_map": "Afficher sur la carte",
   "cfg_biomeblocker_map_show_on_map_desc": "Marque les biomes scellés sur la grande carte. Réglage local.",

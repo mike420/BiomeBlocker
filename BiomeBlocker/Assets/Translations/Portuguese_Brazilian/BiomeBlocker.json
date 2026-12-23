@@ -30,6 +30,8 @@
   "cfg_biomeblocker_wall_brightness_desc": "Intensidade do brilho da parede. Configuração local.",
   "cfg_biomeblocker_wall_scroll_speed": "Velocidade de rolagem",
   "cfg_biomeblocker_wall_scroll_speed_desc": "Velocidade com que os hexágonos sobem pela parede (metros por segundo). 0 os deixa parados. Configuração local.",
+  "cfg_biomeblocker_wall_hit_distortion": "Distorção de impacto",
+  "cfg_biomeblocker_wall_hit_distortion_desc": "Intensidade das ondulações da parede, que distorcem a visão através dela, onde um jogador, criatura ou navio a atinge. 0 desativa. Configuração local.",
   "cfg_biomeblocker_section_map": "Mapa",
   "cfg_biomeblocker_map_show_on_map": "Mostrar no mapa",
   "cfg_biomeblocker_map_show_on_map_desc": "Marca os biomas selados no mapa grande. Configuração local.",

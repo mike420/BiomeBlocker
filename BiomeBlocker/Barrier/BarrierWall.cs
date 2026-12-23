@@ -65,6 +65,7 @@ internal class BarrierWall : MonoBehaviour
 		_renderer.shadowCastingMode = ShadowCastingMode.Off;
 		_renderer.receiveShadows = false;
 		_renderer.enabled = false;
+		gameObject.AddComponent<BarrierRipples>().Init(_mesh);
 	}
 
 	private void OnDestroy()

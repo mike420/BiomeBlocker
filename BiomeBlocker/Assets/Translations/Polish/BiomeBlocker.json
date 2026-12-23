@@ -30,6 +30,8 @@
   "cfg_biomeblocker_wall_brightness_desc": "Jak jasno świeci ściana. Ustawienie lokalne.",
   "cfg_biomeblocker_wall_scroll_speed": "Szybkość przewijania",
   "cfg_biomeblocker_wall_scroll_speed_desc": "Jak szybko sześciokąty przesuwają się w górę ściany (metry na sekundę). 0 zatrzymuje je w miejscu. Ustawienie lokalne.",
+  "cfg_biomeblocker_wall_hit_distortion": "Zniekształcenie przy uderzeniu",
+  "cfg_biomeblocker_wall_hit_distortion_desc": "Jak mocno ściana faluje i zniekształca widok w miejscu, w które uderza gracz, stworzenie lub statek. 0 wyłącza efekt. Ustawienie lokalne.",
   "cfg_biomeblocker_section_map": "Mapa",
   "cfg_biomeblocker_map_show_on_map": "Pokaż na mapie",
   "cfg_biomeblocker_map_show_on_map_desc": "Zaznacza zapieczętowane biomy na dużej mapie. Ustawienie lokalne.",

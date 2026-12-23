@@ -30,6 +30,8 @@
   "cfg_biomeblocker_wall_brightness_desc": "Wie hell die Wand leuchtet. Lokale Einstellung.",
   "cfg_biomeblocker_wall_scroll_speed": "Scrollgeschwindigkeit",
   "cfg_biomeblocker_wall_scroll_speed_desc": "Wie schnell sich die Sechsecke an der Wand nach oben bewegen (Meter pro Sekunde). 0 lässt sie stillstehen. Lokale Einstellung.",
+  "cfg_biomeblocker_wall_hit_distortion": "Aufprallverzerrung",
+  "cfg_biomeblocker_wall_hit_distortion_desc": "Wie stark die Wand Wellen schlägt und die Sicht verzerrt, wo ein Spieler, eine Kreatur oder ein Schiff sie trifft. 0 schaltet es aus. Lokale Einstellung.",
   "cfg_biomeblocker_section_map": "Karte",
   "cfg_biomeblocker_map_show_on_map": "Auf der Karte zeigen",
   "cfg_biomeblocker_map_show_on_map_desc": "Markiert versiegelte Biome auf der großen Karte. Lokale Einstellung.",

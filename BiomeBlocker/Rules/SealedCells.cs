@@ -78,6 +78,30 @@ internal static class SealedCells
 		return stopped;
 	}
 
+	/// <summary>The nearest point of the barrier, when it is within the radius (at most a cell) of this place, on either side of it.</summary>
+	public static bool FindWall(Vector3 position, float radius, out Vector3 wall)
+	{
+		wall = position;
+		int x = CellOf(position.x), z = CellOf(position.z);
+		bool isSealed = IsSealed(x, z);
+		float nearest = radius;
+		for (int side = 0; side <= 1; side++)
+		{
+			float edgeX = EdgeOf(x + side), edgeZ = EdgeOf(z + side);
+			if (Mathf.Abs(edgeX - position.x) < nearest && IsSealed(x + side * 2 - 1, z) != isSealed)
+			{
+				nearest = Mathf.Abs(edgeX - position.x);
+				wall = new Vector3(edgeX, position.y, position.z);
+			}
+			if (Mathf.Abs(edgeZ - position.z) < nearest && IsSealed(x, z + side * 2 - 1) != isSealed)
+			{
+				nearest = Mathf.Abs(edgeZ - position.z);
+				wall = new Vector3(position.x, position.y, edgeZ);
+			}
+		}
+		return nearest < radius;
+	}
+
 	/// <summary>
 	/// The nearest place outside the barrier: land when there is some nearby, else water, else the nearest land there is.
 	/// It is just inside the edge of its cell, at the height of the ground or the water.

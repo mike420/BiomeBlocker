@@ -30,6 +30,8 @@
   "cfg_biomeblocker_wall_brightness_desc": "Intensidad del brillo del muro. Ajuste local.",
   "cfg_biomeblocker_wall_scroll_speed": "Velocidad de desplazamiento",
   "cfg_biomeblocker_wall_scroll_speed_desc": "Velocidad con la que los hexágonos suben por el muro (metros por segundo). 0 los deja quietos. Ajuste local.",
+  "cfg_biomeblocker_wall_hit_distortion": "Distorsión de impacto",
+  "cfg_biomeblocker_wall_hit_distortion_desc": "Intensidad con la que el muro ondula y distorsiona la vista donde lo golpea un jugador, una criatura o un barco. 0 la desactiva. Ajuste local.",
   "cfg_biomeblocker_section_map": "Mapa",
   "cfg_biomeblocker_map_show_on_map": "Mostrar en el mapa",
   "cfg_biomeblocker_map_show_on_map_desc": "Marca los biomas sellados en el mapa grande. Ajuste local.",

@@ -30,6 +30,8 @@
   "cfg_biomeblocker_wall_brightness_desc": "Duvarın ne kadar parlak olduğu. Yerel ayar.",
   "cfg_biomeblocker_wall_scroll_speed": "Kayma Hızı",
   "cfg_biomeblocker_wall_scroll_speed_desc": "Altıgenlerin duvarda yukarı doğru ne kadar hızlı kaydığı (saniyede metre). 0 onları sabit tutar. Yerel ayar.",
+  "cfg_biomeblocker_wall_hit_distortion": "Çarpma Bozulması",
+  "cfg_biomeblocker_wall_hit_distortion_desc": "Bir oyuncu, yaratık veya gemi duvara çarptığında duvarın ne kadar dalgalanıp görüntüyü bozacağı. 0 kapatır. Yerel ayar.",
   "cfg_biomeblocker_section_map": "Harita",
   "cfg_biomeblocker_map_show_on_map": "Haritada Göster",
   "cfg_biomeblocker_map_show_on_map_desc": "Mühürlü biyomları büyük haritada işaretler. Yerel ayar.",

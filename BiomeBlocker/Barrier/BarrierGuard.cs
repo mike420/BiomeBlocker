@@ -10,7 +10,7 @@ internal static class BarrierGuard
 {
 	private const float PlayerRadius = 0.6f;
 	private const float MountRadius = 1.5f;
-	private const float ShipRadius = 8f;
+	internal const float ShipRadius = 8f;
 
 	// Slower than this into the wall is leaning on it: no zap, no message
 	private const float HitSpeed = 0.5f;
@@ -87,7 +87,7 @@ internal static class BarrierGuard
 				player.AttachStop();
 				Place(player, outside);
 				BarrierMessages.Blocked(biome);
-				BarrierSounds.PlayHit(position + Vector3.up);
+				Struck(position, PlayerRadius, player.GetVelocity().magnitude);
 			}
 			else if (Time.time >= s_nextMoveOut)
 			{
@@ -118,7 +118,7 @@ internal static class BarrierGuard
 			Heightmap.Biome biome = SealedCells.BiomeAt(position);
 			Place(mount, outside);
 			BarrierMessages.Blocked(biome);
-			BarrierSounds.PlayHit(position + Vector3.up);
+			Struck(position, MountRadius, mount.GetVelocity().magnitude);
 		}
 		else
 		{
@@ -233,9 +233,15 @@ internal static class BarrierGuard
 		if ((before - velocity).magnitude > HitSpeed)
 		{
 			BarrierMessages.Blocked(BiomeAhead(position, before, radius + 0.5f));
-			BarrierSounds.PlayHit(hit + Vector3.up);
+			Struck(hit, radius, (before - velocity).magnitude);
 		}
 		return true;
+	}
+
+	private static void Struck(Vector3 at, float radius, float speed)
+	{
+		BarrierSounds.PlayHit(at + Vector3.up);
+		BarrierRipples.Hit(at + Vector3.up, radius, speed);
 	}
 
 	// The sealed biome in the way: straight ahead along either axis, or else past the corner between them

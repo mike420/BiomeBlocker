@@ -30,6 +30,8 @@
   "cfg_biomeblocker_wall_brightness_desc": "How bright the wall glows. Local setting.",
   "cfg_biomeblocker_wall_scroll_speed": "Scroll Speed",
   "cfg_biomeblocker_wall_scroll_speed_desc": "How fast the hexagons move up the wall (metres per second). 0 keeps them still. Local setting.",
+  "cfg_biomeblocker_wall_hit_distortion": "Hit Distortion",
+  "cfg_biomeblocker_wall_hit_distortion_desc": "How strongly the wall ripples, bending the view through it, where a player, creature or ship hits it. 0 turns it off. Local setting.",
   "cfg_biomeblocker_section_map": "Map",
   "cfg_biomeblocker_map_show_on_map": "Show On Map",
   "cfg_biomeblocker_map_show_on_map_desc": "Mark sealed biomes on the large map. Local setting.",

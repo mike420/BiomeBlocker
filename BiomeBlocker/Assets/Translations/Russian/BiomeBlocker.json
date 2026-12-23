@@ -30,6 +30,8 @@
   "cfg_biomeblocker_wall_brightness_desc": "Насколько ярко светится стена. Локальная настройка.",
   "cfg_biomeblocker_wall_scroll_speed": "Скорость прокрутки",
   "cfg_biomeblocker_wall_scroll_speed_desc": "Как быстро шестиугольники движутся вверх по стене (метров в секунду). 0 — неподвижны. Локальная настройка.",
+  "cfg_biomeblocker_wall_hit_distortion": "Искажение при ударе",
+  "cfg_biomeblocker_wall_hit_distortion_desc": "Насколько сильно стена идёт рябью и искажает вид там, где в неё врезается игрок, существо или корабль. 0 отключает эффект. Локальная настройка.",
   "cfg_biomeblocker_section_map": "Карта",
   "cfg_biomeblocker_map_show_on_map": "Показывать на карте",
   "cfg_biomeblocker_map_show_on_map_desc": "Отмечает закрытые биомы на большой карте. Локальная настройка.",

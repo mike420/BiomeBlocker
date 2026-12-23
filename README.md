@@ -41,18 +41,18 @@ You need Windows, Visual Studio with the .NET Framework 4.8.1 targeting pack, an
 
 Every build copies the dll and translations to the two `MOD_` paths, so close the game first. A **Release** build also sets the version in `manifest.json` and makes the package zip in `BiomeBlocker/ThunderStore`.
 
-The wall and map shaders are in the asset bundle `BiomeBlocker/Resources/biomeblocker`. It is built in the BiomeBlocker Unity project with **Biome Blocker > Build AssetBundle**, which copies it here.
+The wall, ripple and map shaders, and the wall's sound, are in the asset bundle `BiomeBlocker/Resources/biomeblocker`. It is built in the BiomeBlocker Unity project with **Biome Blocker > Build AssetBundle**, which copies it here.
 
 ## Layout
 
 | Part | What it holds |
 | --- | --- |
 | `Rules/` | Which biomes are sealed (from BiomeLock, or the boss order), and which of the game's biome cells that covers |
-| `Barrier/` | Holding the player, mounts and ships; the wall, sounds and messages |
+| `Barrier/` | Holding the player, mounts and ships; the wall, its ripples, sounds and messages |
 | `Map/` | The sealed biomes on the map and minimap |
 | `BiomeLock/` | The published BiomeLock API, unchanged |
 | `Patches/` | The Harmony patches: player and mount movement, ships, and teleporting |
-| `Resources/` | The asset bundle with the wall and map materials |
+| `Resources/` | The asset bundle with the wall, ripple and map materials and the wall's sound |
 | `Translations.cs` | The mod's words, from `Assets/Translations` |
 
 ## Help and suggestions

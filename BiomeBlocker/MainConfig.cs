@@ -34,6 +34,7 @@ internal static class MainConfig
 	public static ConfigEntry<Color> wallColor;
 	public static ConfigEntry<float> wallBrightness;
 	public static ConfigEntry<float> wallScrollSpeed;
+	public static ConfigEntry<float> hitDistortion;
 
 	public static ConfigEntry<bool> showOnMap;
 	public static ConfigEntry<bool> showOnMinimap;
@@ -62,6 +63,7 @@ internal static class MainConfig
 		wallColor = config.BindConfigInOrder("Wall", "Color", defaultValue: new Color(0f, 0.4f, 0.8f, 1f), "Color of the wall. Local setting.", synced: false, sectionOrder: true, settingOrder: true);
 		wallBrightness = config.BindConfigInOrder("Wall", "Brightness", defaultValue: 0.5f, "How bright the wall glows. Local setting.", synced: false, sectionOrder: true, settingOrder: true, acceptableValues: new AcceptableValueRange<float>(0.05f, 2f));
 		wallScrollSpeed = config.BindConfigInOrder("Wall", "Scroll Speed", defaultValue: 0.5f, "How fast the hexagons move up the wall (metres per second). 0 keeps them still. Local setting.", synced: false, sectionOrder: true, settingOrder: true, acceptableValues: new AcceptableValueRange<float>(0f, 5f));
+		hitDistortion = config.BindConfigInOrder("Wall", "Hit Distortion", defaultValue: 1f, "How strongly the wall ripples, bending the view through it, where a player, creature or ship hits it. 0 turns it off. Local setting.", synced: false, sectionOrder: true, settingOrder: true, acceptableValues: new AcceptableValueRange<float>(0f, 2f));
 
 		showOnMap = config.BindConfigInOrder("Map", "Show On Map", defaultValue: true, "Mark sealed biomes on the large map. Local setting.", synced: false, sectionOrder: true, settingOrder: true);
 		showOnMinimap = config.BindConfigInOrder("Map", "Show On Minimap", defaultValue: true, "Mark sealed biomes on the minimap. Local setting.", synced: false, sectionOrder: true, settingOrder: true);

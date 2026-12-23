@@ -30,6 +30,8 @@
   "cfg_biomeblocker_wall_brightness_desc": "墙的发光亮度。本地设置。",
   "cfg_biomeblocker_wall_scroll_speed": "滚动速度",
   "cfg_biomeblocker_wall_scroll_speed_desc": "六边形沿墙向上移动的速度（米/秒）。0 为静止不动。本地设置。",
+  "cfg_biomeblocker_wall_hit_distortion": "撞击扭曲",
+  "cfg_biomeblocker_wall_hit_distortion_desc": "玩家、生物或船只撞到墙时，墙面泛起波纹并扭曲视野的强度。0 为关闭。本地设置。",
   "cfg_biomeblocker_section_map": "地图",
   "cfg_biomeblocker_map_show_on_map": "在地图上显示",
   "cfg_biomeblocker_map_show_on_map_desc": "在大地图上标出被封锁的群系。本地设置。",

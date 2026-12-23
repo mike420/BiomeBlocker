@@ -64,6 +64,7 @@
     <Compile Include="Barrier\BarrierAssets.cs" />
     <Compile Include="Barrier\BarrierGuard.cs" />
     <Compile Include="Barrier\BarrierMessages.cs" />
+    <Compile Include="Barrier\BarrierRipples.cs" />
     <Compile Include="Barrier\BarrierSlide.cs" />
     <Compile Include="Barrier\BarrierSounds.cs" />
     <Compile Include="Barrier\BarrierWall.cs" />
