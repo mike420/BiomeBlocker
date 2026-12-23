@@ -51,7 +51,7 @@
   "cfg_biomeblocker_sounds_hit_sound_opt_shield": "Escudo",
   "cfg_biomeblocker_sounds_hit_sound_opt_off": "Ninguno",
   "cfg_biomeblocker_sounds_hum": "Zumbido",
-  "cfg_biomeblocker_sounds_hum_desc": "El muro zumba como un generador de escudo cuando estás cerca. Ajuste local.",
+  "cfg_biomeblocker_sounds_hum_desc": "El muro zumba con electricidad cuando estás cerca. Ajuste local.",
   "cfg_biomeblocker_sounds_hum_volume": "Volumen del zumbido",
   "cfg_biomeblocker_sounds_hum_volume_desc": "Volumen (porcentaje) del zumbido; el volumen de efectos del juego se aplica además. Ajuste local."
 }

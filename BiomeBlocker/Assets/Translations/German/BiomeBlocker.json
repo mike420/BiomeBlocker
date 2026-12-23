@@ -51,7 +51,7 @@
   "cfg_biomeblocker_sounds_hit_sound_opt_shield": "Schild",
   "cfg_biomeblocker_sounds_hit_sound_opt_off": "Aus",
   "cfg_biomeblocker_sounds_hum": "Summen",
-  "cfg_biomeblocker_sounds_hum_desc": "Die Wand summt wie ein Schildgenerator, wenn du in ihrer Nähe bist. Lokale Einstellung.",
+  "cfg_biomeblocker_sounds_hum_desc": "Die Wand summt elektrisch, wenn du in ihrer Nähe bist. Lokale Einstellung.",
   "cfg_biomeblocker_sounds_hum_volume": "Lautstärke des Summens",
   "cfg_biomeblocker_sounds_hum_volume_desc": "Lautstärke (Prozent) des Summens; die Effektlautstärke des Spiels gilt zusätzlich. Lokale Einstellung."
 }

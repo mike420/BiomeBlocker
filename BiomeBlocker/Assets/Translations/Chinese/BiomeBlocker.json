@@ -51,7 +51,7 @@
   "cfg_biomeblocker_sounds_hit_sound_opt_shield": "护盾",
   "cfg_biomeblocker_sounds_hit_sound_opt_off": "关闭",
   "cfg_biomeblocker_sounds_hum": "嗡鸣声",
-  "cfg_biomeblocker_sounds_hum_desc": "靠近时，墙会像护盾发生器一样嗡鸣。本地设置。",
+  "cfg_biomeblocker_sounds_hum_desc": "靠近时，墙会发出电流的嗡鸣声。本地设置。",
   "cfg_biomeblocker_sounds_hum_volume": "嗡鸣音量",
   "cfg_biomeblocker_sounds_hum_volume_desc": "嗡鸣声的音量（百分比）；游戏自身的音效音量会叠加生效。本地设置。"
 }

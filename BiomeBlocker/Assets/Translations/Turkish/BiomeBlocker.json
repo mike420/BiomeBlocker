@@ -51,7 +51,7 @@
   "cfg_biomeblocker_sounds_hit_sound_opt_shield": "Kalkan",
   "cfg_biomeblocker_sounds_hit_sound_opt_off": "Kapalı",
   "cfg_biomeblocker_sounds_hum": "Uğultu",
-  "cfg_biomeblocker_sounds_hum_desc": "Yakınındayken duvar bir kalkan jeneratörü gibi uğuldar. Yerel ayar.",
+  "cfg_biomeblocker_sounds_hum_desc": "Yakınındayken duvar elektrikle uğuldar. Yerel ayar.",
   "cfg_biomeblocker_sounds_hum_volume": "Uğultu Sesi",
   "cfg_biomeblocker_sounds_hum_volume_desc": "Uğultunun ses düzeyi (yüzde); oyunun kendi efekt sesi de ayrıca uygulanır. Yerel ayar."
 }

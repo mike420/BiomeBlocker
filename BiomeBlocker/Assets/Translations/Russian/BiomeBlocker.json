@@ -51,7 +51,7 @@
   "cfg_biomeblocker_sounds_hit_sound_opt_shield": "Щит",
   "cfg_biomeblocker_sounds_hit_sound_opt_off": "Выкл.",
   "cfg_biomeblocker_sounds_hum": "Гул",
-  "cfg_biomeblocker_sounds_hum_desc": "Стена гудит, как генератор щита, когда вы рядом. Локальная настройка.",
+  "cfg_biomeblocker_sounds_hum_desc": "Стена гудит от электричества, когда вы рядом. Локальная настройка.",
   "cfg_biomeblocker_sounds_hum_volume": "Громкость гула",
   "cfg_biomeblocker_sounds_hum_volume_desc": "Громкость гула (в процентах); громкость эффектов игры тоже учитывается. Локальная настройка."
 }

@@ -72,8 +72,8 @@ internal static class MainConfig
 		showMessages = config.BindConfigInOrder("Messages", "Show Messages", defaultValue: true, "Say which boss to defeat when the barrier stops you. Local setting.", synced: false, sectionOrder: true, settingOrder: true);
 
 		hitSound = config.BindConfigInOrder("Sounds", "Hit Sound", defaultValue: HitSound.Ward, "Sound when the barrier stops you. Ward: the zap of a ward. Shield: a hit on a shield generator's dome. Local setting.", synced: false, sectionOrder: true, settingOrder: true);
-		hum = config.BindConfigInOrder("Sounds", "Hum", defaultValue: true, "The wall hums like a shield generator when you are near it. Local setting.", synced: false, sectionOrder: true, settingOrder: true);
-		humVolume = config.BindConfigInOrder("Sounds", "Hum Volume", defaultValue: 60f, "Volume (percent) of the hum; the game's own sound effects volume applies on top. Local setting.", synced: false, sectionOrder: true, settingOrder: true, acceptableValues: new AcceptableValueRange<float>(0f, 100f));
+		hum = config.BindConfigInOrder("Sounds", "Hum", defaultValue: true, "The wall hums with electricity when you are near it. Local setting.", synced: false, sectionOrder: true, settingOrder: true);
+		humVolume = config.BindConfigInOrder("Sounds", "Hum Volume", defaultValue: 20f, "Volume (percent) of the hum; the game's own sound effects volume applies on top. Local setting.", synced: false, sectionOrder: true, settingOrder: true, acceptableValues: new AcceptableValueRange<float>(0f, 100f));
 
 		// Decimal settings rounded (and kept in range) whichever editor sets them
 		MagicMike.ModSettings.ConfigRounding.RoundAll(config);

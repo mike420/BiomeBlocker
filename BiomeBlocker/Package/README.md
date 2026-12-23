@@ -14,7 +14,7 @@ It works with **BiomeLock**, which then decides which biomes are sealed, and jus
   * **A real wall**: it stops you, the mount you ride and the ship you steer. Portals into a sealed biome won't take you.
   * **Force field**: blue hexagons that scroll upwards and fade in as you get close. Color, brightness, speed, height and distance are up to you.
   * **On the map**: sealed biomes are marked on the map and the minimap, only where you have explored.
-  * **Sounds**: the zap of a ward when it stops you, and the hum of a shield generator when you are near.
+  * **Sounds**: the zap of a ward when it stops you, and an electric hum when you are near.
   * **Never stuck**: if you end up inside a sealed biome, the barrier moves you to the nearest open ground.
   * **Deep water stays open**: sail past a sealed biome, but don't try to land.
   * **Per player**: each player sees and feels the barrier for their own progress.
@@ -69,7 +69,7 @@ Press **F7** for the Mod Settings panel, or edit `BepInEx/config/MagicMike.Biome
     * **Show Messages** (on): says which boss to defeat.
   * **Sounds**:
     * **Hit Sound** (Ward): Ward, Shield or Off.
-    * **Hum** (on), **Hum Volume** (60).
+    * **Hum** (on), **Hum Volume** (20).
 
 <br>
 

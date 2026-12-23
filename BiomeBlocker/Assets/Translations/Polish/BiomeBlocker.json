@@ -51,7 +51,7 @@
   "cfg_biomeblocker_sounds_hit_sound_opt_shield": "Tarcza",
   "cfg_biomeblocker_sounds_hit_sound_opt_off": "Wyłączony",
   "cfg_biomeblocker_sounds_hum": "Buczenie",
-  "cfg_biomeblocker_sounds_hum_desc": "Ściana buczy jak generator tarczy, gdy jesteś blisko. Ustawienie lokalne.",
+  "cfg_biomeblocker_sounds_hum_desc": "Ściana buczy od elektryczności, gdy jesteś blisko. Ustawienie lokalne.",
   "cfg_biomeblocker_sounds_hum_volume": "Głośność buczenia",
   "cfg_biomeblocker_sounds_hum_volume_desc": "Głośność (w procentach) buczenia; głośność efektów w grze działa dodatkowo. Ustawienie lokalne."
 }

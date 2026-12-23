@@ -51,7 +51,7 @@
   "cfg_biomeblocker_sounds_hit_sound_opt_shield": "방패",
   "cfg_biomeblocker_sounds_hit_sound_opt_off": "끄기",
   "cfg_biomeblocker_sounds_hum": "윙윙거림",
-  "cfg_biomeblocker_sounds_hum_desc": "가까이 가면 벽이 방패 발생기처럼 윙윙거립니다. 로컬 설정입니다.",
+  "cfg_biomeblocker_sounds_hum_desc": "가까이 가면 벽에서 전기가 윙윙거리는 소리가 납니다. 로컬 설정입니다.",
   "cfg_biomeblocker_sounds_hum_volume": "윙윙거림 음량",
   "cfg_biomeblocker_sounds_hum_volume_desc": "윙윙거리는 소리의 음량(퍼센트)입니다. 게임의 효과음 음량도 함께 적용됩니다. 로컬 설정입니다."
 }

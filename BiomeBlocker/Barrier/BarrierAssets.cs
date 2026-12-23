@@ -5,7 +5,7 @@ using UnityEngine;
 
 namespace BiomeBlocker;
 
-// The materials of the wall and the map, from the asset bundle built into the mod
+// The materials of the wall and the map, and the wall's sound, from the asset bundle built into the mod
 internal static class BarrierAssets
 {
 	private const string BundleName = "biomeblocker";
@@ -13,6 +13,8 @@ internal static class BarrierAssets
 	public static Material Wall { get; private set; }
 
 	public static Material Map { get; private set; }
+
+	public static AudioClip Hum { get; private set; }
 
 	public static void Load()
 	{
@@ -35,6 +37,11 @@ internal static class BarrierAssets
 		}
 		Wall = LoadMaterial(bundle, "BiomeBlockerBarrier");
 		Map = LoadMaterial(bundle, "BiomeBlockerMap");
+		Hum = bundle.LoadAsset<AudioClip>("mixkit-electricity-intense-hum-2138");
+		if (Hum == null)
+		{
+			Jotunn.Logger.LogWarning("The hum is missing from the asset bundle.");
+		}
 		bundle.Unload(unloadAllLoadedObjects: false);
 	}
 

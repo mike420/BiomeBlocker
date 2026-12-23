@@ -51,7 +51,7 @@
   "cfg_biomeblocker_sounds_hit_sound_opt_shield": "Bouclier",
   "cfg_biomeblocker_sounds_hit_sound_opt_off": "Aucun",
   "cfg_biomeblocker_sounds_hum": "Bourdonnement",
-  "cfg_biomeblocker_sounds_hum_desc": "Le mur bourdonne comme un générateur de bouclier quand vous êtes proche. Réglage local.",
+  "cfg_biomeblocker_sounds_hum_desc": "Le mur bourdonne d'électricité quand vous êtes proche. Réglage local.",
   "cfg_biomeblocker_sounds_hum_volume": "Volume du bourdonnement",
   "cfg_biomeblocker_sounds_hum_volume_desc": "Volume (pourcentage) du bourdonnement ; le volume des effets du jeu s'applique en plus. Réglage local."
 }

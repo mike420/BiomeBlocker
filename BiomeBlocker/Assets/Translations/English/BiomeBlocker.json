@@ -51,7 +51,7 @@
   "cfg_biomeblocker_sounds_hit_sound_opt_shield": "Shield",
   "cfg_biomeblocker_sounds_hit_sound_opt_off": "Off",
   "cfg_biomeblocker_sounds_hum": "Hum",
-  "cfg_biomeblocker_sounds_hum_desc": "The wall hums like a shield generator when you are near it. Local setting.",
+  "cfg_biomeblocker_sounds_hum_desc": "The wall hums with electricity when you are near it. Local setting.",
   "cfg_biomeblocker_sounds_hum_volume": "Hum Volume",
   "cfg_biomeblocker_sounds_hum_volume_desc": "Volume (percent) of the hum; the game's own sound effects volume applies on top. Local setting."
 }

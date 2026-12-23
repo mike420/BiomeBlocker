@@ -1,21 +1,26 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Audio;
 
 namespace BiomeBlocker;
 
-/// <summary>The barrier's sounds, all the game's own: the zap of a ward (or a hit on a shield generator's dome), and the hum of a shield generator.</summary>
+/// <summary>The barrier's sounds: the game's own zap of a ward (or a hit on a shield generator's dome), and the mod's own electric hum.</summary>
 internal class BarrierSounds : MonoBehaviour
 {
 	private const float HitInterval = 1.2f;
 	private const float HitLifetime = 6f;
 	private const float HumFade = 0.8f;
 
+	// Below 1 is deeper (and slower): 0.7 is about six semitones down
+	private const float HumPitch = 0.7f;
+
 	private static readonly List<GameObject> s_wardHit = new List<GameObject>();
 	private static readonly List<GameObject> s_shieldHit = new List<GameObject>();
 
 	// Whose prefabs the sounds were taken from (a new one for every world joined)
 	private static ZNetScene s_from;
-	private static AudioSource s_humTemplate;
+	// The mixer group of the shield generator's own hum, so the game's sound effects volume applies
+	private static AudioMixerGroup s_humGroup;
 	private static float s_nextHit;
 
 	private AudioSource _hum;
@@ -52,9 +57,9 @@ internal class BarrierSounds : MonoBehaviour
 		if (MainConfig.hum.Value && wall != null && wall.IsNear)
 		{
 			FindSounds();
-			if (_hum == null && s_humTemplate != null)
+			if (_hum == null && s_from != null && BarrierAssets.Hum != null)
 			{
-				_hum = MakeHum(s_humTemplate);
+				_hum = MakeHum();
 			}
 			volume = Mathf.Clamp01(1f - wall.NearestDistance / MainConfig.viewDistance.Value) * MainConfig.humVolume.Value / 100f;
 		}
@@ -80,14 +85,14 @@ internal class BarrierSounds : MonoBehaviour
 		}
 	}
 
-	private AudioSource MakeHum(AudioSource template)
+	private AudioSource MakeHum()
 	{
 		GameObject source = new GameObject("BiomeBlocker Hum");
 		source.transform.SetParent(transform);
 		AudioSource hum = source.AddComponent<AudioSource>();
-		hum.clip = ClipOf(template);
-		hum.outputAudioMixerGroup = template.outputAudioMixerGroup;
-		hum.pitch = template.pitch;
+		hum.clip = BarrierAssets.Hum;
+		hum.outputAudioMixerGroup = s_humGroup;
+		hum.pitch = HumPitch;
 		hum.loop = true;
 		hum.playOnAwake = false;
 		hum.volume = 0f;
@@ -129,14 +134,14 @@ internal class BarrierSounds : MonoBehaviour
 			AddSounds(shield.m_shieldHitEffects, s_shieldHit);
 			foreach (AudioSource source in shield.GetComponentsInChildren<AudioSource>(includeInactive: true))
 			{
-				if (source.loop && ClipOf(source) != null)
+				if (source.loop && source.outputAudioMixerGroup != null)
 				{
-					s_humTemplate = source;
+					s_humGroup = source.outputAudioMixerGroup;
 					break;
 				}
 			}
 		}
-		Jotunn.Logger.LogDebug($"Sounds found: {s_wardHit.Count} ward, {s_shieldHit.Count} shield, hum {(s_humTemplate != null ? ClipOf(s_humTemplate).name : "none")}.");
+		Jotunn.Logger.LogDebug($"Sounds found: {s_wardHit.Count} ward, {s_shieldHit.Count} shield, hum group {(s_humGroup != null ? s_humGroup.name : "none")}.");
 	}
 
 	// Only the effect's sounds: the ward's flash would light up the ward, which isn't here
@@ -153,15 +158,5 @@ internal class BarrierSounds : MonoBehaviour
 				sounds.Add(data.m_prefab);
 			}
 		}
-	}
-
-	private static AudioClip ClipOf(AudioSource source)
-	{
-		if (source.clip != null)
-		{
-			return source.clip;
-		}
-		ZSFX sfx = source.GetComponent<ZSFX>();
-		return sfx != null && sfx.m_audioClips != null && sfx.m_audioClips.Length > 0 ? sfx.m_audioClips[0] : null;
 	}
 }
